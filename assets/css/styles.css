@@ -1,0 +1,259 @@
+/* ------------ General ------------ */
+
+:root {
+  --color-primary: #0d6efd;
+  --color-secondary: blue;
+  --color-bg: rgb(77, 163, 255);
+  --color-bg2: rgb(169, 199, 255);
+  --color-bg-dark: rgb(25, 22, 66);
+  --color-bg2-dark: rgb(15, 18, 96);
+  --color-text: white;
+  --color-gray: lightgray;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: all;
+  font-family: "cairo";
+}
+
+body {
+  background: linear-gradient(
+    34deg,
+    var(--color-bg-dark),
+    var(--color-bg2-dark)
+  );
+  color: white;
+}
+
+.body-light {
+  background: linear-gradient(
+    34deg,
+    var(--color-bg),
+    var(--color-bg2)
+  ) !important;
+}
+
+.body-dark {
+  background: linear-gradient(
+    34deg,
+    var(--color-bg-dark),
+    var(--color-bg2-dark)
+  ) !important;
+}
+
+/* ------------ Navbar ------------ */
+
+.circle {
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.logo {
+  box-sizing: content-box;
+  background-color: var(--color-primary);
+}
+
+.button {
+  font: inherit;
+  cursor: pointer;
+  outline: inherit;
+  color: inherit;
+}
+
+.menu {
+  box-sizing: content-box;
+  background-color: var(--color-gray);
+}
+
+#nav-ul {
+  display: none;
+}
+
+#nav-ul-mobile {
+  display: none;
+  position: absolute;
+}
+
+#menu {
+  display: none;
+}
+
+@media screen and (min-width: 992px) {
+  #nav-ul {
+    display: flex !important;
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+    flex-direction: row-reverse;
+  }
+  #nav-ul-mobile {
+    display: none !important;
+  }
+  #menu {
+    display: none !important;
+  }
+}
+
+@media screen and (min-width: 0) and (max-width: 992px) {
+  #menu {
+    display: flex !important;
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+    cursor: pointer;
+  }
+  #nav-ul-mobile {
+    display: flex !important;
+    background-color: var(--color-primary);
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 0;
+  }
+  #nav-ul {
+    display: none !important;
+  }
+}
+
+.text-light {
+  color: black !important;
+}
+
+.text-dark {
+  color: white !important;
+}
+
+.nav-link {
+  color: white;
+}
+
+.hidden {
+  top: -1000px !important;
+}
+
+/* ------------ Main ------------ */
+main {
+  height: 100%;
+  min-height: 80vh;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#top-events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+#new-events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+#new-events-section {
+  margin: 70px 0 40px;
+}
+
+.main-heading {
+  font-size: 3rem;
+  font-weight: 900;
+  margin: 100px 0 0;
+  background-color: var(--color-primary);
+  padding: 20px;
+  border-radius: 20px;
+  max-width: 707px;
+  color: white;
+}
+
+.main-paragraph {
+  margin: 20px 0 0;
+}
+
+.ids-section {
+  font-weight: 500 !important;
+  font-size: larger !important;
+  margin: 20px !important;
+}
+
+.card {
+  cursor: pointer;
+}
+
+.card:hover {
+  scale: 105%;
+}
+
+footer {
+  padding: 40px;
+  background-color: rgb(37, 37, 37);
+  color: white;
+}
+
+/* ------------ All Events ------------ */
+#all-events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+#all-events-section {
+  margin: 70px 0 40px;
+}
+
+.dropdown {
+  margin-top: 50px;
+}
+
+/* ------------ Event ------------ */
+
+#event-section {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin: 70px 0 40px;
+}
+
+#related-events-section {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin: 70px 0 40px;
+}
+
+#related-events-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فعاليات المدينة - حول</title>
+    <link rel="icon" href="./assets/img/logo.svg" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body id="body">
+    <div class="container text-center">
+      <nav
+        id="nav"
+        class="navbar navbar-expand-lg bg-dark justify-content-between"
+        style="
+          position: relative;
+          width: 100%;
+          padding: 20px;
+          position: sticky;
+          top: 0;
+          flex-direction: row-reverse;
+          z-index: 20;
+        "
+      >
+        <ul id="nav-ul-mobile" class="navbar-nav mr-auto hidden">
+          <li class="nav-item">
+            <a name="nav-link" class="nav-link" href="./index.html">
+              الرئيسية</a
+            >
+          </li>
+          <li class="nav-item">
+            <a name="nav-link" class="nav-link" href="./events.html"
+              >الفعاليات</a
+            >
+          </li>
+          <li class="nav-item">
+            <a name="nav-link" class="nav-link" href="./about.html">حول</a>
+          </li>
+          <li class="nav-item">
+            <a name="nav-link" class="nav-link" href="./contact.html"
+              >التواصل</a
+            >
+          </li>
+        </ul>
+        <div id="logo-menu">
+          <img
+            src="./assets/img/logo.svg"
+            alt="logo"
+            width="30"
+            height="30"
+            class="logo circle"
+          />
+        </div>
+
+        <div style="margin: 0">
+          <div id="menu" onclick="toggleMenu()">
+            <img
+              src="./assets/img/menu.svg"
+              alt="logo"
+              width="30"
+              height="30"
+              class="menu circle"
+            />
+          </div>
+          <ul id="nav-ul" class="navbar-nav mr-auto">
+            <li class="nav-item">
+              <a name="nav-link" class="nav-link" href="./index.html">
+                الرئيسية</a
+              >
+            </li>
+            <li class="nav-item">
+              <a name="nav-link" class="nav-link" href="./events.html"
+                >الفعاليات</a
+              >
+            </li>
+            <li
+              style="
+                background-color: var(--color-primary);
+                border-radius: 10px;
+              "
+              class="nav-item"
+            >
+              <a name="nav-link" class="nav-link" href="./about.html">حول</a>
+            </li>
+            <li class="nav-item">
+              <a name="nav-link" class="nav-link" href="./contact.html"
+                >التواصل</a
+              >
+            </li>
+          </ul>
+        </div>
+        <button
+          onclick="changeTheme()"
+          id="theme-toggle"
+          class="button circle"
+          type="submit"
+          style="border: 2px black; background-color: lightgray"
+        >
+          <img
+            src="./assets/img/sun.svg"
+            alt="toggle"
+            width="30"
+            height="30"
+            class="circle"
+            style="filter: brightness(0)"
+          />
+        </button>
+      </nav>
+      <main>
+        <section id="about-section" style="font-size: x-large">
+          هدفنا هو إعطاء معلومات موثوقة وصحيحة بشأن الفعاليات التي تحدث في
+          المدينة، وأن نكون مواكبين لجميع التطورات الأخدث فالأحدث، وأن نساهم في
+          خدمة المجتمع ولو بشيء يسير
+        </section>
+        <section
+          id="team-section"
+          style="font-size: xx-large; margin-top: 50px; font-weight: 900"
+        >
+          فريقنا
+          <section class="ids-section">
+            <p>chadan_239252</p>
+            <p>dana_301487</p>
+            <p>diaa_alden_299506</p>
+            <p>dalal_286933</p>
+          </section>
+        </section>
+      </main>
+      <footer id="footer">جميع الحقوق محفوطة ©</footer>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
